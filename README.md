@@ -56,7 +56,7 @@ A sales head at a B2B computer hardware company needs to know who is strong or w
 
 ## How I built this
 
-I used Claude (an AI assistant) for guidance and rectification (without losing privacy of the data): to ask suggestion, rectify DAX and SQL Query. I ran every query, built the dashboard, and prepared the reports and recommendations on my own.
+I used Claude (an AI assistant) for guidance and rectification: to ask suggestion, rectify DAX and SQL Query. I ran every query, built the dashboard, and prepared the reports and recommendations on my own.
 
 
 ## Author
